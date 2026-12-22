@@ -6,9 +6,9 @@
 
 _What real usage showed: numbers if your tool has analytics, counted behavior if it does not. Put the signal that matters on screen._
 
-- **Primary signal:** _____
-- **What moved:** _____
-- **What didn't:** _____
+- **Primary signal:** Access review completion rate.
+- **What moved:** Reviews for risky users (undetermined access) is completed.
+- **What didn't:** Not all users are reviewed as the flow is disconnected, suggested auto-verification should be added for non-risky users.
 
 _No usage evidence captured yet._
 
@@ -16,7 +16,7 @@ _No usage evidence captured yet._
 
 | Change | Hypothesis | Result |
 |---|---|---|
-| _____ | _____ | _____ |
+| Change | _____ | _____ |
 
 ## Peer feedback
 
@@ -24,14 +24,14 @@ _____
 
 ## The recommendation
 
-**Decision:** ☐ Go  ☐ Iterate  ☐ Kill
+**Decision:** ☐ Go  ☑ Iterate  ☐ Kill
 
 _The evidence that justifies the call:_
 
-_____
+The Access review rate is low as navigation is confusing
 
 ## Final showcase
 
-- **Demo link:** _____
-- **The one-sentence story:** _____
-- **Where it landed on the Confidence Line (M2 → now):** _____
+- **Demo link:** https://mrudulahg01.github.io/vibe-coding
+- **The one-sentence story:** See who can make sensitive changes, how they got access, and whether they still need it.
+- **Where it landed on the Confidence Line (M2 → now):** Risk is highlighted for reviewer to take action, executives can see the snapshot of current state.
